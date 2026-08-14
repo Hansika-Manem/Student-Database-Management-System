@@ -1,0 +1,54 @@
+CourseID,CourseTitle,CourseCode,Credits,Department
+1,Intro to Programming,CS101,3,Computer Science
+2,Data Structures,CS102,4,Computer Science
+3,Algorithms,CS103,3,Computer Science
+4,Database Systems,CS104,3,Computer Science
+5,Operating Systems,CS105,2,Computer Science
+6,Computer Networks,CS106,3,Computer Science
+7,Machine Learning,CS107,3,Computer Science
+8,Software Engineering,CS108,4,Computer Science
+9,Web Development,CS109,3,Computer Science
+10,Artificial Intelligence,CS110,4,Computer Science
+11,Calculus I,MATH111,2,Mathematics
+12,Calculus II,MATH112,2,Mathematics
+13,Linear Algebra,MATH113,2,Mathematics
+14,Discrete Mathematics,MATH114,4,Mathematics
+15,Statistics,MATH115,3,Mathematics
+16,Probability Theory,MATH116,3,Mathematics
+17,Number Theory,MATH117,3,Mathematics
+18,Differential Equations,MATH118,3,Mathematics
+19,Classical Mechanics,PHY119,1,Physics
+20,Electromagnetism,PHY120,4,Physics
+21,Thermodynamics,PHY121,4,Physics
+22,Quantum Physics,PHY122,3,Physics
+23,Optics,PHY123,4,Physics
+24,Principles of Management,BUS124,3,Business
+25,Financial Accounting,BUS125,3,Business
+26,Marketing Fundamentals,BUS126,3,Business
+27,Business Ethics,BUS127,3,Business
+28,Organizational Behavior,BUS128,4,Business
+29,Microeconomics,BUS129,3,Business
+30,Macroeconomics,BUS130,2,Business
+31,English Composition,ENG131,1,English
+32,World Literature,ENG132,4,English
+33,Creative Writing,ENG133,1,English
+34,Technical Writing,ENG134,2,English
+35,General Biology,BIO135,3,Biology
+36,Genetics,BIO136,3,Biology
+37,Microbiology,BIO137,4,Biology
+38,Human Anatomy,BIO138,4,Biology
+39,Ecology,BIO139,4,Biology
+40,General Chemistry,CHEM140,3,Chemistry
+41,Organic Chemistry,CHEM141,1,Chemistry
+42,Inorganic Chemistry,CHEM142,4,Chemistry
+43,Biochemistry,CHEM143,4,Chemistry
+44,World History,HIST144,3,History
+45,Modern History,HIST145,3,History
+46,Ancient Civilizations,HIST146,2,History
+47,Introduction to Psychology,PSY147,3,Psychology
+48,Cognitive Psychology,PSY148,4,Psychology
+49,Developmental Psychology,PSY149,4,Psychology
+50,Circuit Theory,EE150,2,Electrical Engineering
+51,Digital Logic Design,EE151,1,Electrical Engineering
+52,Signals and Systems,EE152,1,Electrical Engineering
+53,Control Systems,EE153,4,Electrical Engineering
